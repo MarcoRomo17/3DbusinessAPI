@@ -3,11 +3,9 @@ from .config import Config
 from .database.db import db #En este es una importacion de un archivo de una carpeta (que en un rato haremos)
 from flask_migrate import Migrate
 from flask_cors import CORS
-from flask_jwt_extended import JWTManager
 
 #instancias de esa libreria
 migrate= Migrate()
-jwt = JWTManager()
 
 def create_app():
     app= Flask(__name__)
