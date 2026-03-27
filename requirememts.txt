@@ -1,0 +1,10 @@
+Flask
+Flask-SQLAlchemy
+Flask-Migrate
+python-dotenv
+marshmallow
+marshmallow-sqlalchemy
+Werkzeug
+flask-cors
+pymysql
+cryptography
